@@ -1,150 +1,12 @@
 {
  "version": 1,
- "updated": "2026-12-01T21:38:26+03:30",
+ "updated": "2026-12-02T06:19:40+03:30",
  "items": {
-  "22767a3e9bdfb4cb9c36fc7bd7b3393f22ca9dd0": {
-   "ts": "2026-11-21T22:52:36+03:30",
-   "proto": "vless",
-   "host": "961ec0g.nl17.h1clayd.click",
-   "port": 443
-  },
-  "a6b7436bee5d8a658e74c815e323c41242249389": {
-   "ts": "2026-11-21T22:52:36+03:30",
-   "proto": "vless",
-   "host": "95.85.231.3",
-   "port": 2087
-  },
-  "f2e62333c18767004dfdd4f7c6e53028aeaa3d1a": {
-   "ts": "2026-11-21T22:52:36+03:30",
-   "proto": "vless",
-   "host": "150.251.141.246",
-   "port": 443
-  },
-  "88ad876c364f49d378a68fb5a98af74b23cfacc9": {
-   "ts": "2026-11-21T22:52:36+03:30",
-   "proto": "vless",
-   "host": "122.8.93.4",
-   "port": 8443
-  },
-  "257713e8e573149ae99187b40b2610feb187ae02": {
-   "ts": "2026-11-21T22:52:36+03:30",
-   "proto": "vless",
-   "host": "178.20.28.5",
-   "port": 8443
-  },
-  "c463ac07c88774aea31898e96785d3f3f410749a": {
-   "ts": "2026-11-21T22:52:36+03:30",
-   "proto": "vless",
-   "host": "48.103.231.82",
-   "port": 443
-  },
-  "8441fcf0f72a53ace4951f53b66495e8654b98fa": {
-   "ts": "2026-11-21T22:52:36+03:30",
-   "proto": "vmess",
-   "host": "172.64.229.21",
-   "port": 443
-  },
-  "c36f012bc259b285f499cf5db5ed204bcce2396c": {
-   "ts": "2026-11-21T22:52:36+03:30",
-   "proto": "ss",
-   "host": "leviko-it9085.shopingggg.ir",
-   "port": 8388
-  },
-  "fb96403243863d4d723c2918b88bb437f0cb4a9c": {
-   "ts": "2026-11-22T03:27:43+03:30",
-   "proto": "vless",
-   "host": "717252g.nl8.h1clayd.click",
-   "port": 443
-  },
   "8d177511e3eb9f8a387531d11a8070c04e87db5d": {
    "ts": "2026-11-25T22:52:27+03:30",
    "proto": "vless",
    "host": "178.17.52.31",
    "port": 2087
-  },
-  "de656280c67ebaa69861dde1992de42981ca5f07": {
-   "ts": "2026-11-22T03:27:43+03:30",
-   "proto": "vless",
-   "host": "95.85.231.3",
-   "port": 2087
-  },
-  "48f60340c6b92943f10eebce185d8dc92577030c": {
-   "ts": "2026-11-22T03:27:43+03:30",
-   "proto": "vless",
-   "host": "50.7.221.219",
-   "port": 443
-  },
-  "066ab268bb59cc1c1670b19d7a5c92adfc821408": {
-   "ts": "2026-11-22T03:27:43+03:30",
-   "proto": "vless",
-   "host": "136.148.83.132",
-   "port": 8443
-  },
-  "4a7785a58c6f0de53249a1abb948dbf25afaaf91": {
-   "ts": "2026-11-22T03:27:43+03:30",
-   "proto": "vless",
-   "host": "94.183.164.176",
-   "port": 443
-  },
-  "f971f17d5fef07dd85675e2707b66506dc2929fb": {
-   "ts": "2026-11-22T03:27:43+03:30",
-   "proto": "vmess",
-   "host": "188.114.99.137",
-   "port": 443
-  },
-  "58a49fce513ae9d6b28cd8fb0785e106e63a70d4": {
-   "ts": "2026-11-22T03:27:43+03:30",
-   "proto": "ss",
-   "host": "sonau.yaremonta.loc.cc",
-   "port": 1080
-  },
-  "c0e41fb4393c6d4732d9303e8422705194cba7df": {
-   "ts": "2026-11-22T04:52:51+03:30",
-   "proto": "vless",
-   "host": "164.37.224.246",
-   "port": 443
-  },
-  "2adf43d3112f8ca7ad3a5e1562b3f5f6cc62c6a6": {
-   "ts": "2026-11-22T04:52:51+03:30",
-   "proto": "vless",
-   "host": "94.183.164.176",
-   "port": 443
-  },
-  "aa0cf5e48ad9970358094149f234ec88f0d90e5e": {
-   "ts": "2026-11-22T04:52:51+03:30",
-   "proto": "vless",
-   "host": "132.243.67.224",
-   "port": 443
-  },
-  "9c2b67cca69260999a25a5072ef22b899f81d62e": {
-   "ts": "2026-11-22T04:52:51+03:30",
-   "proto": "vless",
-   "host": "62.233.39.5",
-   "port": 8443
-  },
-  "f5d9b5c80aec848cc4fda9f73ecf1565899ff6ed": {
-   "ts": "2026-11-22T04:52:51+03:30",
-   "proto": "vless",
-   "host": "79.182.39.131",
-   "port": 443
-  },
-  "934c79b2da6ae38c960db8df2fc834966d3a1bc4": {
-   "ts": "2026-11-22T04:52:51+03:30",
-   "proto": "vless",
-   "host": "201.8.64.253",
-   "port": 443
-  },
-  "0a10abdb69f26851c02c97435681634d91e1c0f6": {
-   "ts": "2026-11-22T04:52:51+03:30",
-   "proto": "vmess",
-   "host": "188.114.99.137",
-   "port": 2083
-  },
-  "7e95d2540366cc9929542b5c0b168dad91b67035": {
-   "ts": "2026-11-22T04:52:51+03:30",
-   "proto": "ss",
-   "host": "leviko-it7954.shopingggg.ir",
-   "port": 8388
   },
   "c1553019cff0bcc5e4d004f543dc77f9af369821": {
    "ts": "2026-11-22T12:24:27+03:30",
@@ -2262,6 +2124,54 @@
    "ts": "2026-12-01T21:38:26+03:30",
    "proto": "ss",
    "host": "leviko-de9126.shopingggg.ir",
+   "port": 443
+  },
+  "c37e7c3a7cf8a95f65443ceb3cb18c22c5cd9225": {
+   "ts": "2026-12-02T06:19:40+03:30",
+   "proto": "vless",
+   "host": "coughed-gongs.freevideochats.org",
+   "port": 443
+  },
+  "28eb70a9b5fa4940605c740762c2a5e3eef8f19d": {
+   "ts": "2026-12-02T06:19:40+03:30",
+   "proto": "vless",
+   "host": "020684g.us3.h1clayd.click",
+   "port": 443
+  },
+  "8c8b90a3f49f1ed749be5085ca3a6be0a5214f07": {
+   "ts": "2026-12-02T06:19:40+03:30",
+   "proto": "vless",
+   "host": "fdd919g.de40.h1clayd.shop",
+   "port": 443
+  },
+  "569f482adeed44e8138c9a1ecbe08f4ef2e6cf24": {
+   "ts": "2026-12-02T06:19:40+03:30",
+   "proto": "vless",
+   "host": "85d9e9g.pl17.h1clayd.shop",
+   "port": 443
+  },
+  "464ecef992ff6e0a7ed3c666bbe983af486a31cf": {
+   "ts": "2026-12-02T06:19:40+03:30",
+   "proto": "vless",
+   "host": "daa46eg.nl1.h1clayd.click",
+   "port": 443
+  },
+  "000858035acefeecc82c519b4a1a4ee0deb8219c": {
+   "ts": "2026-12-02T06:19:40+03:30",
+   "proto": "vless",
+   "host": "230f3cg.nl22.h1clayd.shop",
+   "port": 443
+  },
+  "3141307aa928ed33aa923fd3123e0c9f30c463cb": {
+   "ts": "2026-12-02T06:19:40+03:30",
+   "proto": "vmess",
+   "host": "104.24.0.1",
+   "port": 8443
+  },
+  "ffd9f39550bc107129d0f7cb0e2caf84d5a1d10d": {
+   "ts": "2026-12-02T06:19:40+03:30",
+   "proto": "ss",
+   "host": "leviko-de0280.shopingggg.ir",
    "port": 443
   }
  }
