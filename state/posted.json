@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-05T11:26:32+03:30",
+ "updated": "2026-12-05T17:21:47+03:30",
  "items": {
   "8d177511e3eb9f8a387531d11a8070c04e87db5d": {
    "ts": "2026-11-25T22:52:27+03:30",
@@ -31,54 +31,6 @@
    "proto": "vless",
    "host": "e60833x.nl7.h1clayd.click",
    "port": 443
-  },
-  "e599ba210a96c33de5609768e2a1669aa556ef2c": {
-   "ts": "2026-11-25T12:13:55+03:30",
-   "proto": "vless",
-   "host": "n2.fernstatic.com",
-   "port": 443
-  },
-  "5d51209acbe139a7c6bd557dd122435261a6d54c": {
-   "ts": "2026-11-25T12:13:55+03:30",
-   "proto": "vless",
-   "host": "2.27.27.33",
-   "port": 443
-  },
-  "c240c0e97f47b331af0fc9a9535a21496ad14373": {
-   "ts": "2026-11-25T12:13:55+03:30",
-   "proto": "vless",
-   "host": "13.141.36.141",
-   "port": 443
-  },
-  "11078cf48e9e793f315dd66a878f93c4be7c6811": {
-   "ts": "2026-11-25T12:13:55+03:30",
-   "proto": "vless",
-   "host": "5.83.142.50",
-   "port": 443
-  },
-  "0f57fa6cd8e469baadbecab606f52d8c9d988f51": {
-   "ts": "2026-11-25T12:13:55+03:30",
-   "proto": "vless",
-   "host": "193.233.89.130",
-   "port": 8443
-  },
-  "6790aef07c1587fba02243a3da9ba6f5bcef3b8f": {
-   "ts": "2026-11-25T12:13:55+03:30",
-   "proto": "vless",
-   "host": "93.183.127.54",
-   "port": 2087
-  },
-  "88923f0997f47e9183da719631e46e0138d74248": {
-   "ts": "2026-11-25T12:13:55+03:30",
-   "proto": "vmess",
-   "host": "172.67.190.164",
-   "port": 443
-  },
-  "3d4c88007073013a81c01be9d48759883006a873": {
-   "ts": "2026-11-25T12:13:55+03:30",
-   "proto": "ss",
-   "host": "sg1.ssobfs.site",
-   "port": 8388
   },
   "2f968d76f02ccde6169ec1da43ba8e44e0640981": {
    "ts": "2026-11-25T18:32:07+03:30",
@@ -1939,6 +1891,54 @@
    "proto": "ss",
    "host": "leviko-ch5435.shopingggg.ir",
    "port": 443
+  },
+  "ff11310b2d45801c77d9d3523f46cea8abe5810b": {
+   "ts": "2026-12-05T17:21:47+03:30",
+   "proto": "vless",
+   "host": "es.vilarisvpn.com",
+   "port": 443
+  },
+  "e27637db4164f1b422886d6500adc193b565f1e8": {
+   "ts": "2026-12-05T17:21:47+03:30",
+   "proto": "vless",
+   "host": "n4.fernstatic.com",
+   "port": 443
+  },
+  "ff00a2d5d0843ec4a4c47c5c2f847c932d50aa1b": {
+   "ts": "2026-12-05T17:21:47+03:30",
+   "proto": "vless",
+   "host": "c2a3fcg.de27.hopnode.icu",
+   "port": 443
+  },
+  "f4e3dcfc2e17b007c489202295f3fe5ebf4f4147": {
+   "ts": "2026-12-05T17:21:47+03:30",
+   "proto": "vless",
+   "host": "13.141.36.136",
+   "port": 443
+  },
+  "781b57d8a1e9effbcb7c25b9d3be0dd7b891914a": {
+   "ts": "2026-12-05T17:21:47+03:30",
+   "proto": "vless",
+   "host": "80.71.227.88",
+   "port": 443
+  },
+  "a979068d6acdad3767ce8d5fc0b7ded6bd6c21ae": {
+   "ts": "2026-12-05T17:21:47+03:30",
+   "proto": "vless",
+   "host": "164.37.224.246",
+   "port": 443
+  },
+  "48ebbdbca52579db03e6314026d4dbf11cfd16c6": {
+   "ts": "2026-12-05T17:21:47+03:30",
+   "proto": "vmess",
+   "host": "172.67.190.164",
+   "port": 443
+  },
+  "d7ac0a0a28090f3ff16aa88766b36a011454ef2f": {
+   "ts": "2026-12-05T17:21:47+03:30",
+   "proto": "ss",
+   "host": "leviko-sg8131.shopingggg.ir",
+   "port": 19999
   }
  }
 }
