@@ -1,16 +1,16 @@
 {
- "ran_at": "2026-12-06T01:06:38+03:30",
+ "ran_at": "2026-12-06T03:40:59+03:30",
  "dry_run": false,
  "engine": "xray",
- "parsed_unique": 9997,
- "targets": 6722,
- "alive_tcp": 3251,
- "alive": 99,
+ "parsed_unique": 10041,
+ "targets": 6764,
+ "alive_tcp": 3234,
+ "alive": 105,
  "xray_tested": 300,
- "xray_alive": 99,
- "candidates_new": 32,
- "posted": 7,
- "reused": 1,
+ "xray_alive": 105,
+ "candidates_new": 37,
+ "posted": 8,
+ "reused": 0,
  "feedback_in": 0,
- "message_len": 4030
+ "message_len": 3766
 }
