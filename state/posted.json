@@ -1,60 +1,12 @@
 {
  "version": 1,
- "updated": "2026-12-06T21:26:50+03:30",
+ "updated": "2026-12-07T02:28:22+03:30",
  "items": {
   "3f33d3ce525074abed26dad296ac3f09fb87f24f": {
    "ts": "2026-12-06T01:06:38+03:30",
    "proto": "ss",
    "host": "jpa.123069.xyz",
    "port": 53758
-  },
-  "d27d35b43f9160d0ecb5d77290b93ec6db2c05f3": {
-   "ts": "2026-11-26T23:21:48+03:30",
-   "proto": "vless",
-   "host": "guide.blog-forme.ru",
-   "port": 2087
-  },
-  "de29cbf32b388137ce6079dd1a37c48245cf6bf6": {
-   "ts": "2026-11-26T23:21:48+03:30",
-   "proto": "vless",
-   "host": "e60833x.nl7.h1clayd.click",
-   "port": 443
-  },
-  "b8373e0b2767c3ac1612e221fc6996c881e44970": {
-   "ts": "2026-11-26T23:21:48+03:30",
-   "proto": "vless",
-   "host": "94.183.206.227",
-   "port": 443
-  },
-  "6fda816986fb13b504cafde5f2b295babd206aeb": {
-   "ts": "2026-11-26T23:21:48+03:30",
-   "proto": "vless",
-   "host": "143.246.41.117",
-   "port": 443
-  },
-  "7607081d92bcd59157432d50fe1ef030ea5700e6": {
-   "ts": "2026-11-26T23:21:48+03:30",
-   "proto": "vless",
-   "host": "136.148.85.91",
-   "port": 8443
-  },
-  "fd3eae1bc891cb77bf18a65234337d39339fe9bd": {
-   "ts": "2026-11-26T23:21:48+03:30",
-   "proto": "vless",
-   "host": "143.246.211.240",
-   "port": 443
-  },
-  "0eeb1c04a2e3c2ff52ef78bbe7b306bc24941fe7": {
-   "ts": "2026-11-26T23:21:48+03:30",
-   "proto": "vless",
-   "host": "196.245.153.156",
-   "port": 443
-  },
-  "291d0c0d6f469b5ef39ab6d830190bd36f6bdca7": {
-   "ts": "2026-11-26T23:21:48+03:30",
-   "proto": "vless",
-   "host": "free-amsterdam-node-1.cloudwidecdn.com",
-   "port": 443
   },
   "1d94a0cac55edc7b0299172f5ff4ce8e370ed8fc": {
    "ts": "2026-11-27T05:16:46+03:30",
@@ -1980,6 +1932,54 @@
    "ts": "2026-12-06T21:26:50+03:30",
    "proto": "ss",
    "host": "jp.sth-outline.giize.com",
+   "port": 1081
+  },
+  "d99e4069f0afe08b7e339fc2b6057bb711b8668b": {
+   "ts": "2026-12-07T02:28:22+03:30",
+   "proto": "vless",
+   "host": "ch.alderfield.apruxdomain.xyz",
+   "port": 8443
+  },
+  "5d0f9301c542e18b14dc693d3f99a1232b603a25": {
+   "ts": "2026-12-07T02:28:22+03:30",
+   "proto": "vless",
+   "host": "72.57.78.170",
+   "port": 443
+  },
+  "633cac4e206a7cace7deba9c5ee81a5c916d37bf": {
+   "ts": "2026-12-07T02:28:22+03:30",
+   "proto": "vless",
+   "host": "78.40.209.80",
+   "port": 8443
+  },
+  "d9646e8c8dcef9472b4cb9e89ebb7efebef43228": {
+   "ts": "2026-12-07T02:28:22+03:30",
+   "proto": "vless",
+   "host": "153.56.231.249",
+   "port": 443
+  },
+  "e3860bc88553d629700cf3e6f008a9a429e9f0e2": {
+   "ts": "2026-12-07T02:28:22+03:30",
+   "proto": "vless",
+   "host": "153.56.231.190",
+   "port": 443
+  },
+  "8bd90039ecde4ad60ee8593e1c5280647b8426fa": {
+   "ts": "2026-12-07T02:28:22+03:30",
+   "proto": "vless",
+   "host": "164.37.224.246",
+   "port": 443
+  },
+  "6b8f017bc9592e7c87fb0ea6faf5172ba49ad0a9": {
+   "ts": "2026-12-07T02:28:22+03:30",
+   "proto": "vmess",
+   "host": "172.66.0.1",
+   "port": 443
+  },
+  "42bbf4e91f10f7bffb3f29e4e01aba1911c6cba8": {
+   "ts": "2026-12-07T02:28:22+03:30",
+   "proto": "ss",
+   "host": "sg.sth-outline.giize.com",
    "port": 1081
   }
  }
