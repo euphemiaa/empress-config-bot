@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-08T14:29:00+03:30",
+ "updated": "2026-12-08T15:55:19+03:30",
  "items": {
   "3f33d3ce525074abed26dad296ac3f09fb87f24f": {
    "ts": "2026-12-06T01:06:38+03:30",
@@ -1909,6 +1909,54 @@
    "proto": "ss",
    "host": "leviko-gb4611.shopingggg.ir",
    "port": 443
+  },
+  "b4f8d9a49a68eee9ac72d8f48e6b79d23104ea37": {
+   "ts": "2026-12-08T15:55:19+03:30",
+   "proto": "vless",
+   "host": "nl-egl-1.opentun.net",
+   "port": 2053
+  },
+  "941d8ca0c9f6b149c5779957cda7326cddac4154": {
+   "ts": "2026-12-08T15:55:19+03:30",
+   "proto": "vless",
+   "host": "nl-egl-1.opentun.net",
+   "port": 8443
+  },
+  "b52e5900ebee0687fb71dc42efba3f4f07803860": {
+   "ts": "2026-12-08T15:55:19+03:30",
+   "proto": "vless",
+   "host": "de-fra-2.opentun.net",
+   "port": 8443
+  },
+  "fb9c23896b9783d47f32c2497d87ab7e031a8810": {
+   "ts": "2026-12-08T15:55:19+03:30",
+   "proto": "vless",
+   "host": "leviko-nl2019.shopingggg.ir",
+   "port": 443
+  },
+  "611bb694c2c0debaceada92916d8d2f22dd08783": {
+   "ts": "2026-12-08T15:55:19+03:30",
+   "proto": "vless",
+   "host": "de-fra-2.opentun.net",
+   "port": 2053
+  },
+  "d45796ff526697ad84d532a7f8ce1cd5f1f38f59": {
+   "ts": "2026-12-08T15:55:19+03:30",
+   "proto": "vless",
+   "host": "5.175.161.102",
+   "port": 443
+  },
+  "fbf8e0aed67345267c9e969da42384984d60acaa": {
+   "ts": "2026-12-08T15:55:19+03:30",
+   "proto": "vmess",
+   "host": "172.64.155.209",
+   "port": 8443
+  },
+  "df042784e3847cf0eb0eca8b22d214d66d7d4785": {
+   "ts": "2026-12-08T15:55:19+03:30",
+   "proto": "ss",
+   "host": "sg-telegram-khp25-viber-09773510813.premiumx.giize.com",
+   "port": 1080
   }
  }
 }
