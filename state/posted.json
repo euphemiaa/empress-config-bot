@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-09T15:05:05+03:30",
+ "updated": "2026-12-09T17:13:53+03:30",
  "items": {
   "3f33d3ce525074abed26dad296ac3f09fb87f24f": {
    "ts": "2026-12-06T01:06:38+03:30",
@@ -1812,6 +1812,54 @@
    "ts": "2026-12-09T15:05:05+03:30",
    "proto": "ss",
    "host": "leviko-nl2957.shopingggg.ir",
+   "port": 443
+  },
+  "285f4e186ee65464fe03d36a2b906827eef18901": {
+   "ts": "2026-12-09T17:13:53+03:30",
+   "proto": "vless",
+   "host": "nl-egl-1.opentun.net",
+   "port": 2053
+  },
+  "82061f0c4ef309f46bc1657f408d074c335cc423": {
+   "ts": "2026-12-09T17:13:53+03:30",
+   "proto": "vless",
+   "host": "perm.gosgenarchive.com",
+   "port": 443
+  },
+  "17eba738ff7be25cec5847f034cc85c2948fb7b7": {
+   "ts": "2026-12-09T17:13:53+03:30",
+   "proto": "vless",
+   "host": "leviko-nl3664.shopingggg.ir",
+   "port": 8443
+  },
+  "9d7c37b4e70e493665d9399017026d12ae7bdc68": {
+   "ts": "2026-12-09T17:13:53+03:30",
+   "proto": "vless",
+   "host": "qvk5au-nl.happy-cozy.com",
+   "port": 443
+  },
+  "f66f6de1b3273b80ed453ca6632e70d7123843c5": {
+   "ts": "2026-12-09T17:13:53+03:30",
+   "proto": "vless",
+   "host": "de-fra-2.opentun.net",
+   "port": 8443
+  },
+  "09fca613b6488ae667b304e8ec6cd7f3fdcdf76d": {
+   "ts": "2026-12-09T17:13:53+03:30",
+   "proto": "vless",
+   "host": "nl-egl-1.opentun.net",
+   "port": 8443
+  },
+  "db8a2f27f4a0e32fa796d850431f0c704d617d5d": {
+   "ts": "2026-12-09T17:13:53+03:30",
+   "proto": "ss",
+   "host": "leviko-de0601.shopingggg.ir",
+   "port": 443
+  },
+  "9012534d553f2b045b9854c72fe3d8fb886b7f14": {
+   "ts": "2026-12-09T17:13:53+03:30",
+   "proto": "ss",
+   "host": "leviko-ch0902.shopingggg.ir",
    "port": 443
   }
  }
