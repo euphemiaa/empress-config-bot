@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-10T06:44:09+03:30",
+ "updated": "2026-12-10T08:11:46+03:30",
  "items": {
   "3f33d3ce525074abed26dad296ac3f09fb87f24f": {
    "ts": "2026-12-06T01:06:38+03:30",
@@ -1722,6 +1722,54 @@
    "ts": "2026-12-10T06:44:09+03:30",
    "proto": "ss",
    "host": "leviko-gb7091.shopingggg.ir",
+   "port": 443
+  },
+  "475d1c320422c6d963c10559118223d01a604a88": {
+   "ts": "2026-12-10T08:11:46+03:30",
+   "proto": "vless",
+   "host": "pl.alderfield.apruxdomain.xyz",
+   "port": 8443
+  },
+  "e4b883bf3b919cec2193b2e81915380249f7c45e": {
+   "ts": "2026-12-10T08:11:46+03:30",
+   "proto": "vless",
+   "host": "coughed-gongs.freevideochats.org",
+   "port": 443
+  },
+  "7ae203567686d0ab788616ead2bbbf410efe9420": {
+   "ts": "2026-12-10T08:11:46+03:30",
+   "proto": "vless",
+   "host": "homestead-walloping.sports-streams.org",
+   "port": 443
+  },
+  "a331c9c1284647195c823d8b015f1c7c1809e116": {
+   "ts": "2026-12-10T08:11:46+03:30",
+   "proto": "vless",
+   "host": "216.9.226.74",
+   "port": 8443
+  },
+  "ec8599ca0ecfd2eee75c1e49835be05c77d5f6a0": {
+   "ts": "2026-12-10T08:11:46+03:30",
+   "proto": "vless",
+   "host": "217.60.27.246",
+   "port": 443
+  },
+  "11e08c45f3a8e87a7d02ea272715ab3970c92fb9": {
+   "ts": "2026-12-10T08:11:46+03:30",
+   "proto": "vless",
+   "host": "5.8.93.203",
+   "port": 443
+  },
+  "abcdf17433a56af22ab0099e0c7eaf1857ba5b80": {
+   "ts": "2026-12-10T08:11:46+03:30",
+   "proto": "vmess",
+   "host": "188.114.99.137",
+   "port": 8443
+  },
+  "8682c5cb197cc5819285b69726028b027692f651": {
+   "ts": "2026-12-10T08:11:46+03:30",
+   "proto": "ss",
+   "host": "leviko-de8881.shopingggg.ir",
    "port": 443
   }
  }
