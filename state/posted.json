@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-11T14:26:37+03:30",
+ "updated": "2026-12-11T15:19:33+03:30",
  "items": {
   "3f33d3ce525074abed26dad296ac3f09fb87f24f": {
    "ts": "2026-12-06T01:06:38+03:30",
@@ -1723,6 +1723,48 @@
    "proto": "trojan",
    "host": "104.17.128.1",
    "port": 2096
+  },
+  "45e4588755a32de373dcf5d3e66af339ba59112a": {
+   "ts": "2026-12-11T15:19:33+03:30",
+   "proto": "vless",
+   "host": "c2a3fcg.de27.hopnode.icu",
+   "port": 443
+  },
+  "65cb84ef0c891d9473688f7231f7c6fe15299c19": {
+   "ts": "2026-12-11T15:19:33+03:30",
+   "proto": "vless",
+   "host": "r9.pythonmakemigreat.wiki",
+   "port": 8443
+  },
+  "c085372a2d6d31d0dccd6b4d7973d09976476601": {
+   "ts": "2026-12-11T15:19:33+03:30",
+   "proto": "vless",
+   "host": "b99f90x.es2.hopnode.icu",
+   "port": 443
+  },
+  "896d76476933f4c6a68da8cc0dfeba9cd33cf0b1": {
+   "ts": "2026-12-11T15:19:33+03:30",
+   "proto": "vless",
+   "host": "15b171g.nl7.h1clayd.click",
+   "port": 443
+  },
+  "973a231097a50d45c2082045ef20dc68624d54e4": {
+   "ts": "2026-12-11T15:19:33+03:30",
+   "proto": "vless",
+   "host": "88.216.130.35",
+   "port": 443
+  },
+  "a975e0e0e49b7ae37b714304a6528b9fba0c7696": {
+   "ts": "2026-12-11T15:19:33+03:30",
+   "proto": "vless",
+   "host": "164.37.224.245",
+   "port": 443
+  },
+  "e18dc7399d303e986fb6df6e0c2cd8c9d3e6217a": {
+   "ts": "2026-12-11T15:19:33+03:30",
+   "proto": "vmess",
+   "host": "188.114.99.137",
+   "port": 443
   }
  }
 }
