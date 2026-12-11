@@ -1,108 +1,12 @@
 {
  "version": 1,
- "updated": "2026-12-10T23:50:30+03:30",
+ "updated": "2026-12-11T14:26:37+03:30",
  "items": {
   "3f33d3ce525074abed26dad296ac3f09fb87f24f": {
    "ts": "2026-12-06T01:06:38+03:30",
    "proto": "ss",
    "host": "jpa.123069.xyz",
    "port": 53758
-  },
-  "c0dc55376e2ba309a2c281cb3e5dbc104d019033": {
-   "ts": "2026-12-01T03:15:16+03:30",
-   "proto": "vless",
-   "host": "85d9e9g.pl17.h1clayd.shop",
-   "port": 443
-  },
-  "140c58f807b1b490dad994a9f19c24e2c11c8908": {
-   "ts": "2026-12-01T03:15:16+03:30",
-   "proto": "vless",
-   "host": "4ad17eg.es17.h1clayd.shop",
-   "port": 443
-  },
-  "a9f8db589e03031780ded6089811c8f9a16d5e7c": {
-   "ts": "2026-12-01T03:15:16+03:30",
-   "proto": "vless",
-   "host": "f5c43cg.nl2.h1clayd.click",
-   "port": 443
-  },
-  "774ac74fd54d02b9ac8255e23e5aa7d38a58cd44": {
-   "ts": "2026-12-01T03:15:16+03:30",
-   "proto": "vless",
-   "host": "e6d5a0g.nl1.h1clayd.click",
-   "port": 443
-  },
-  "dca63973075ecefdeeb2add79f52dfb8bcd86540": {
-   "ts": "2026-12-01T03:15:16+03:30",
-   "proto": "vless",
-   "host": "fcbda2g.ch1.h1clayd.click",
-   "port": 443
-  },
-  "f8b58ee1f96d20a1c629b81e657cefb4f10a69ca": {
-   "ts": "2026-12-01T03:15:16+03:30",
-   "proto": "vless",
-   "host": "india.fastdbn.com",
-   "port": 8443
-  },
-  "e62e54bda7e49a8caf02ee6bdd9a864fb4788da3": {
-   "ts": "2026-12-01T03:15:16+03:30",
-   "proto": "vmess",
-   "host": "104.18.42.163",
-   "port": 443
-  },
-  "f72815210d0763a85458069d969a2ce090fbf481": {
-   "ts": "2026-12-01T03:15:16+03:30",
-   "proto": "ss",
-   "host": "news.bushyjenz.cyou",
-   "port": 42878
-  },
-  "f177b9a4be431e5ae0e0ccc289a2db3e9478270f": {
-   "ts": "2026-12-01T09:21:17+03:30",
-   "proto": "vless",
-   "host": "daa46eg.nl1.h1clayd.click",
-   "port": 443
-  },
-  "c3834d31b8da0d5b70d8b3ffe995a535761d40e4": {
-   "ts": "2026-12-01T09:21:17+03:30",
-   "proto": "vless",
-   "host": "4f1fa3g.nl1.h1clayd.click",
-   "port": 443
-  },
-  "fee2dc8e1dd360db685492b4601fbe0c05bab6ce": {
-   "ts": "2026-12-01T09:21:17+03:30",
-   "proto": "vless",
-   "host": "e6d5a0g.nl1.h1clayd.click",
-   "port": 443
-  },
-  "a8fff1d0b27d1728fb0665ece385ce3ca0acf858": {
-   "ts": "2026-12-01T09:21:17+03:30",
-   "proto": "vless",
-   "host": "faa1edg.de13.h1clayd.click",
-   "port": 443
-  },
-  "ceedbdbd86e731e205f27ac729888fde194ed20a": {
-   "ts": "2026-12-01T09:21:17+03:30",
-   "proto": "vless",
-   "host": "c2b0d2g.nl28.h1clayd.shop",
-   "port": 443
-  },
-  "6daa9f538d7f9212d93e38d81da8f6b09a12f955": {
-   "ts": "2026-12-01T09:21:17+03:30",
-   "proto": "vless",
-   "host": "df149eg.nl1.h1clayd.click",
-   "port": 443
-  },
-  "0c42685e6b030effd625dbdf1e7acf1f16f8c2fc": {
-   "ts": "2026-12-01T09:21:17+03:30",
-   "proto": "vmess",
-   "host": "104.21.91.53",
-   "port": 8443
-  },
-  "bf3c975950fe8897e26055df0944d127a64d537d": {
-   "ts": "2026-12-01T09:21:17+03:30",
-   "proto": "trojan",
-   "host": "172.67.199.12",
-   "port": 443
   },
   "5c97298cd81dbb9fdaa70b084343353a0f4cece6": {
    "ts": "2026-12-01T21:38:26+03:30",
@@ -1771,6 +1675,54 @@
    "proto": "ss",
    "host": "leviko-es6634.shopingggg.ir",
    "port": 443
+  },
+  "87e99378c986e586784e63fb6e587e6513e184b4": {
+   "ts": "2026-12-11T14:26:37+03:30",
+   "proto": "vless",
+   "host": "leviko-nl5593.shopingggg.ir",
+   "port": 443
+  },
+  "f7d46d49116ce94a7411f9bb2d4cf8a8115a10a0": {
+   "ts": "2026-12-11T14:26:37+03:30",
+   "proto": "vless",
+   "host": "b99f90x.es2.hopnode.icu",
+   "port": 443
+  },
+  "ae110a330fdb8c303bd2243241bc1788b2d09c19": {
+   "ts": "2026-12-11T14:26:37+03:30",
+   "proto": "vless",
+   "host": "185.210.155.38",
+   "port": 443
+  },
+  "2161bc857d1d4f3dc40fe115bf4396b304520e0c": {
+   "ts": "2026-12-11T14:26:37+03:30",
+   "proto": "vless",
+   "host": "84.75.64.113",
+   "port": 443
+  },
+  "045cd97607552f76c9ea826a251df87fdead2753": {
+   "ts": "2026-12-11T14:26:37+03:30",
+   "proto": "vless",
+   "host": "31.58.182.10",
+   "port": 443
+  },
+  "5bbf070a0306593ea142925efc5c5d00e778daaf": {
+   "ts": "2026-12-11T14:26:37+03:30",
+   "proto": "vless",
+   "host": "88.216.130.35",
+   "port": 443
+  },
+  "e59ef2668fa4ed952d448bab6169c920129965bb": {
+   "ts": "2026-12-11T14:26:37+03:30",
+   "proto": "vmess",
+   "host": "172.64.145.93",
+   "port": 443
+  },
+  "aa028a17cc1d9187acdebc007afb8ba6f6e329af": {
+   "ts": "2026-12-11T14:26:37+03:30",
+   "proto": "trojan",
+   "host": "104.17.128.1",
+   "port": 2096
   }
  }
 }
